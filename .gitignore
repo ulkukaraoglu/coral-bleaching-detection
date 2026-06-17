@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Sanal ortam
+.venv/
+venv/
+env/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Geçici / çıktı dosyaları
+*.log
+*.tmp
+onnx_outputs_final/
+*.zip
+
+# Veri seti (repoyu hafif tutmak için varsayılan olarak hariç).
+# Veri setini repoya dahil etmek istersen aşağıdaki satırı silebilirsin.
+ai-module/data/
